@@ -1,10 +1,14 @@
 <?php
 /*
-Plugin Name: LX Random Image Plugin
-Description: 支持上传或选择多张图片，后台显示图片列表，并提供随机图片 Shortcode。
-Version: 1.0
-Author: 小小鑫
-*/
+ * Plugin Name: LX Random Image Plugin
+ * Description: 支持上传或选择多张图片，后台显示图片列表，并提供随机图片 Shortcode。
+ * Version: 1.0
+ * Author:            crayonxiaoxin
+ * Author URI:        https://rmb.ee/about
+ * License:           GPL v2 or later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ * Plugin URI: https://github.com/crayonxiaoxin/wp-random-image-plugin
+ */
 
 add_action('admin_menu', 'lx_random_image_add_admin_menu');
 add_action('admin_enqueue_scripts', 'lx_random_image_enqueue_scripts');
